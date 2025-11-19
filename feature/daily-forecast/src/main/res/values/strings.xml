@@ -1,0 +1,29 @@
+<resources>
+    <!-- Daily Forecast Screen -->
+    <string name="back">Back</string>
+    <string name="error_loading_forecast">Error loading forecast</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="no_forecast_data_available">No forecast data available</string>
+    <string name="temperature_high">High</string>
+    <string name="temperature_low">Low</string>
+    <string name="temperature_details">Temperature Details</string>
+    <string name="weather_conditions">Weather Conditions</string>
+    <string name="wind_precipitation">Wind &amp; Precipitation</string>
+    <string name="sun_times">Sun Times</string>
+    <string name="time_morning">Morning</string>
+    <string name="time_day">Day</string>
+    <string name="time_evening">Evening</string>
+    <string name="time_night">Night</string>
+    <string name="feels_like">Feels Like</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="pressure_label">Pressure</string>
+    <string name="cloud_cover_label">Cloud Cover</string>
+    <string name="uv_index_label">UV Index</string>
+    <string name="wind_speed_label">Wind Speed</string>
+    <string name="wind_direction_label">Wind Direction</string>
+    <string name="precipitation_label">Precipitation</string>
+    <string name="wind_gust_label">Wind Gust</string>
+    <string name="na">N/A</string>
+    <string name="sunrise_label">Sunrise</string>
+    <string name="sunset_label">Sunset</string>
+</resources>

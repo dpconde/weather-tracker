@@ -1,0 +1,10 @@
+<resources>
+    <!-- Weekly Forecast Screen -->
+    <string name="error_loading_weather_data">Error loading weather data</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="retry">Retry</string>
+    <string name="weekly_forecast_title">7-Day Weather Forecast</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind</string>
+    <string name="precipitation_label">Precipitation</string>
+</resources>
