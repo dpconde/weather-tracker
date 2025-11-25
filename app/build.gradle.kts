@@ -43,6 +43,7 @@ android {
 }
 
 dependencies {
+    implementation(projects.core.model)
     implementation(projects.core.domain)
     implementation(projects.core.data)
     implementation(projects.core.database)
@@ -62,14 +63,17 @@ dependencies {
 
     // Navigation
     implementation(libs.androidx.navigation.compose)
-    
-//    testImplementation(libs.junit)
-//    androidTestImplementation(libs.androidx.junit)
-//    androidTestImplementation(libs.androidx.espresso.core)
-//    androidTestImplementation(platform(libs.androidx.compose.bom))
-//    androidTestImplementation(libs.androidx.ui.test.junit4)
+
+    // Testing
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.espresso.core)
+    androidTestImplementation(platform(libs.androidx.compose.bom))
+    androidTestImplementation(libs.androidx.ui.test.junit4)
+    debugImplementation(libs.androidx.ui.test.manifest)
+    androidTestImplementation(testFixtures(projects.core.model))
 
     // Hilt testing
-    //androidTestImplementation(libs.hilt.android.testing)
-    //kspAndroidTest(libs.hilt.compiler)
+    androidTestImplementation(libs.hilt.android.testing)
+    kspAndroidTest(libs.hilt.compiler)
 }
